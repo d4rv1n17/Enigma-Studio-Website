@@ -3657,3 +3657,14 @@ html.menu-open .site-header { view-transition-name: none; }
 }
 /* fallback fade: a touch slower and softer */
 html.pt-leave body { transition: opacity .4s cubic-bezier(.4, 0, .2, 1), filter .4s; filter: blur(4px); }
+
+/* "installed through Enigma Hub" note under the Cube / Disk download buttons */
+.via-hub { display: flex; align-items: center; gap: .9rem; max-width: 36rem; margin-top: 1.1rem; padding: .75rem 1rem .75rem .75rem;
+  border: 1px solid rgba(245, 203, 11, .28); border-radius: 14px; background: linear-gradient(90deg, rgba(245, 203, 11, .09), rgba(245, 203, 11, .02));
+  animation: fade-up 1s .4s var(--ease) both; }
+.via-hub__icon { flex: none; display: block; width: 40px; height: 40px; border-radius: 10px; overflow: hidden; box-shadow: 0 0 22px -4px rgba(245, 203, 11, .45); }
+.via-hub__icon img { width: 100%; height: 100%; }
+.via-hub p { margin: 0; font-family: var(--font-text); text-transform: none; letter-spacing: -.005em; font-size: .95rem; line-height: 1.45; color: #cfcfcf; }
+.via-hub strong { color: #fff; font-weight: 600; }
+.via-hub a { color: var(--cube-yellow); text-underline-offset: 3px; white-space: nowrap; }
+@media (max-width: 600px) { .via-hub { align-items: flex-start; } .via-hub p { font-size: .9rem; } }
