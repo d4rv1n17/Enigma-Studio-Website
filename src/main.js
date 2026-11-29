@@ -636,6 +636,11 @@ document.querySelectorAll('[data-yt-frame]').forEach((frame) => {
 
   if (reduceMotion) return;
 
+  // Browsers with cross-document View Transitions (Chrome, Edge, Safari 18.2+)
+  // animate the page change themselves (see @view-transition in styles.css):
+  // no delay, the header stays in place. Others get the fade through black.
+  const nativeVT = typeof window.CSSViewTransitionRule !== 'undefined';
+
   document.addEventListener('click', (e) => {
     const a = e.target.closest('a[href]');
     if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -646,6 +651,7 @@ document.querySelectorAll('[data-yt-frame]').forEach((frame) => {
       if (!url.hash) { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
       return;
     }
+    if (nativeVT) return;                               // the browser animates it
     e.preventDefault();
     if (root.classList.contains('pt-leave')) return;   // already leaving (double click)
     try { sessionStorage.setItem('enigma-pt', '1'); } catch (err) { /* private mode: still navigates */ }
