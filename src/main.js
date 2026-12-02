@@ -108,7 +108,7 @@ const newsBox = document.querySelector('[data-news]');
 if (newsBox && Array.isArray(window.ENIGMA_NEWS)) {
   const all = newsBox.dataset.news === 'all';
   const TAGS = {
-    studio: 'Enigma Studio', vof: 'Veil of Fear', twins: 'Twins’ Hunt', cube: 'Enigma Cube', disk: 'Enigma Disk', hub: 'Enigma Hub',
+    studio: 'Enigma Studio', vof: 'Veil of Fear', twins: 'Twins’ Hunt', cube: 'Enigma Cube', disk: 'Enigma Disk', hub: 'Enigma Hub', control: 'Enigma Control',
   };
   const pick = (v) => (v && typeof v === 'object' ? (v[LANG] || v.en || '') : (v || ''));
   const esc = (x) => String(x).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -242,7 +242,7 @@ if (newsBox && Array.isArray(window.ENIGMA_NEWS)) {
     if (rel.url) document.querySelectorAll(`[data-${prefix}-download]`).forEach((a) => { a.href = rel.url; a.removeAttribute('download'); });
     // the installer's SHA-256 from GitHub; an old hash from config.js is hidden once a newer version is out
     const sha = /^[0-9a-f]{64}$/.test(rel.sha || '') ? rel.sha : '';
-    const cfgVer = ((CONFIG[{ disk: 'enigmaDisk', hub: 'enigmaHub' }[prefix] || 'enigmaCube'] || {}).version || '');
+    const cfgVer = ((CONFIG[{ disk: 'enigmaDisk', hub: 'enigmaHub', control: 'enigmaControl' }[prefix] || 'enigmaCube'] || {}).version || '');
     if (sha || v !== cfgVer) {
       document.querySelectorAll(`[data-${prefix}-sha]`).forEach((el) => { el.textContent = sha; });
       document.querySelectorAll(`[data-${prefix}-hash]`).forEach((el) => { el.hidden = !sha; });
@@ -255,6 +255,7 @@ if (newsBox && Array.isArray(window.ENIGMA_NEWS)) {
   if (CONFIG.enigmaDisk) live(CONFIG.enigmaDisk.repo, 'disk').catch(() => {});
   if (CONFIG.enigmaCube) live(CONFIG.enigmaCube.repo, 'cube').catch(() => {});
   if (CONFIG.enigmaHub) live(CONFIG.enigmaHub.repo, 'hub').catch(() => {});
+  if (CONFIG.enigmaControl) live(CONFIG.enigmaControl.repo, 'control').catch(() => {});
 }
 
 // ---- Phones: keep the page's main action at hand ------------------

@@ -84,6 +84,12 @@ window.ENIGMA_CONFIG = {
   // Enigma Disk: the download button downloads the installer right away.
   // The link always points to EnigmaDiskSetup.exe of the LATEST GitHub release, so a new
   // version needs no change here: publish a release and attach a file with exactly that name.
+  // Enigma Control: installed through Enigma Hub (version is read live from GitHub when there is a release)
+  enigmaControl: {
+    version: '4.1.0',
+    repo: 'https://github.com/d4rv1n17/Enigma-Control',
+  },
+
   enigmaDisk: {
     version: '2.0.0',
     size: '60 MB',

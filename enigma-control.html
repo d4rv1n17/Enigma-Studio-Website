@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enigma Control — Displays, Sound and Screen Capture for Windows</title>
+  <meta name="description" content="Enigma Control is a free Windows app for displays, sound, screenshots, screen recording, clipboard history and scenarios in one place. Its code is on GitHub.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Enigma Control — Displays, Sound and Capture for Windows">
+  <meta property="og:description" content="Displays, sound, screenshots, recording and clipboard in one app. Free, with the code on GitHub.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enigma Studio">
+  <meta property="og:image" content="assets/og/enigma-control.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Enigma Control — Displays, Sound and Capture for Windows">
+  <meta name="twitter:description" content="Displays, sound, screenshots, recording and clipboard in one app. Free, with the code on GitHub.">
+  <meta name="twitter:image" content="assets/og/enigma-control.jpg">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/koulen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="src/styles.css">
+  <script>(function(d){var L,F=d.getAttribute('data-lang-fixed');try{L=F||localStorage.getItem('enigma-lang');if(F)localStorage.setItem('enigma-lang',F)}catch(e){L=F}if(!/^(en|ru|ro|uk)$/.test(L||'')){L='en';var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase();if(/^ru/.test(c)){L='ru';break}if(/^(ro|mo)/.test(c)){L='ro';break}if(/^uk/.test(c)){L='uk';break}if(/^en/.test(c))break}}if(!F&&L!=='en'&&d.hasAttribute('data-built')){location.replace(L+'/'+(location.pathname.split('/').pop()||'index.html')+location.search+location.hash);return}d.lang=L;if(L!=='en'&&!F){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},2500)}})(document.documentElement)</script>
+  <script>try{if(sessionStorage.getItem('enigma-pt')){sessionStorage.removeItem('enigma-pt');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-enter')}}catch(e){}</script>
+</head>
+<body class="theme-cube theme-disk theme-control" data-page="control">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="logo" href="index.html" aria-label="Enigma Studio — home">
+      <img src="assets/brand/logo.svg" alt="Enigma Studio" width="91" height="86">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <div class="nav-group nav-group--games" data-nav-group>
+        <button class="nav-group__btn" type="button" aria-expanded="false" aria-haspopup="true">Games<svg class="nav-group__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav-group__menu">
+          <a class="nav-app nav-app--vof" href="veil-of-fear.html"><img src="assets/brand/nav-vof.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Veil of Fear</span><span class="nav-app__desc">Psychological horror · PC</span></span></a>
+          <a class="nav-app nav-app--ls" href="last-signal.html"><img src="assets/brand/nav-lastsignal.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Last Signal</span><span class="nav-app__desc">Browser prequel · 2 players</span></span></a>
+          <a class="nav-app nav-app--twins" href="twins-hunt.html"><img src="assets/brand/nav-twins.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Twins’ Hunt</span><span class="nav-app__desc">Action horror · Android</span></span></a>
+        </div>
+      </div>
+      <div class="nav-group nav-group--apps is-current" data-nav-group>
+        <button class="nav-group__btn" type="button" aria-expanded="false" aria-haspopup="true">Apps<svg class="nav-group__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav-group__menu">
+          <a class="nav-app nav-app--cube" href="enigma-cube.html"><img src="assets/brand/enigma-cube.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Cube</span><span class="nav-app__desc">Timer and speedcubing school</span></span></a>
+          <a class="nav-app nav-app--disk" href="enigma-disk.html"><img src="assets/brand/enigma-disk.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Disk</span><span class="nav-app__desc">Disk space analyzer</span></span></a>
+          <a class="nav-app nav-app--control" href="enigma-control.html" aria-current="page"><img src="assets/brand/enigma-control.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Control</span><span class="nav-app__desc">Displays, sound and capture</span></span></a>
+          <a class="nav-app nav-app--hub" href="enigma-hub.html"><img src="assets/brand/enigma-hub.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Hub</span><span class="nav-app__desc">All studio apps in one place</span></span></a>
+        </div>
+      </div>
+      <a href="news.html">News</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="xh xh--disk xh--control" aria-labelledby="control-title">
+      <div class="xh__media xh__media--product" aria-hidden="true">
+        <div class="disk-hero__visual" aria-hidden="true">
+          <div class="disk-hero__glow"></div>
+          <img class="ctl-hero__shot" src="assets/app/control-home.webp" alt="" width="1226" height="843" fetchpriority="high">
+        </div>
+      </div>
+      <div class="container xh__body">
+        <p class="xh__kicker"><span class="os-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span>Code on GitHub</span></span><span>Free for Windows</span></p>
+        <h1 class="xh__title" id="control-title">Enigma Control</h1>
+        <p class="xh__lead">Displays, sound, screenshots, recording and the clipboard. One app for all of it.</p>
+        <div class="actions">
+          <a class="dl-btn" data-hub-download href="https://github.com/d4rv1n17/Enigma-Hub/releases/latest/download/EnigmaHubSetup.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="dl-btn__text">
+              <span class="dl-btn__big">Download Enigma Hub</span>
+              <span class="dl-btn__small">Free · Enigma Control installs from it</span>
+            </span>
+          </a>
+          <a class="ghost-btn" href="#screens">Screenshots</a>
+          <a class="ghost-btn gh-btn" href="https://github.com/d4rv1n17/Enigma-Control" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Source code</a>
+        </div>
+        <div class="via-hub">
+          <a class="via-hub__icon" href="enigma-hub.html" tabindex="-1" aria-hidden="true"><img src="assets/brand/enigma-hub.png" alt="" width="40" height="40"></a>
+          <p data-i18n-unit><strong>Enigma Control is installed through Enigma Hub</strong>, our free launcher. Download Hub, open <strong>Discover</strong> and click <strong>Install</strong> next to Enigma Control. <a href="enigma-hub.html">What is Enigma Hub?</a></p>
+        </div>
+      </div>
+      <div class="container xh__facts">
+        <dl class="facts">
+          <div><dt>Type</dt><dd>Displays, sound and capture</dd></div>
+          <div><dt>Platform</dt><dd>Windows 10 / 11</dd></div>
+          <div><dt>Price</dt><dd>Free</dd></div>
+          <div><dt>Source code</dt><dd>On GitHub</dd></div>
+          <div><dt>Languages</dt><dd>5 languages</dd></div>
+          <div><dt>Version</dt><dd><span class="live-dot"></span><span data-control-version>4.1.0</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="split">
+          <div data-reveal>
+            <h2 class="h2" id="about-title">Your whole setup in one window</h2>
+            <div class="frame split__media cube-icon-card">
+              <img src="assets/brand/enigma-control.png" alt="Enigma Control icon: three white squares and a yellow corner" width="256" height="256" loading="lazy">
+            </div>
+          </div>
+          <div class="split__body" data-reveal>
+            <p class="lead">Rotating a monitor, turning the sound down a little, grabbing a screenshot, recording a bug, finding the link you copied an hour ago. Windows can do each of these, but in a dozen different places.</p>
+            <p>Enigma Control puts them in one app with keyboard shortcuts for everything. Scenarios remember a whole setup, like “gaming” or “streaming”, and switch it on with one key or by themselves when a game starts.</p>
+            <p>Everything stays on your computer: no account, no uploads. The app lives in the tray and can start with Windows.</p>
+          </div>
+        </div>
+
+        <ul class="pillars pillars--3" data-reveal>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="7" width="12" height="17" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="17" y="11" width="12" height="9" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 28h4M21 24h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Displays</h3>
+            <p>Drag monitors into place, rotate them, choose the primary one, set resolution and refresh rate. Every change waits 15 seconds for your confirmation.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h5l7-6v20l-7-6H5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 11a6 6 0 0 1 0 10M24 7a11 11 0 0 1 0 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Sound</h3>
+            <p>System volume in 1% steps, a mixer for every app and named audio profiles you can apply from the tray.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 10V6h4M24 6h4v4M28 22v4h-4M8 26H4v-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Enigma Snap</h3>
+            <p>Capture an area, a window, one monitor or all of them. Mark it up with arrows, frames, numbers and blur, or pin it above other windows.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="5" width="24" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M9 12h14M9 17h10M9 22h6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Text from screen</h3>
+            <p>Select any part of the screen and paste its text. Recognition runs on your PC with the Windows languages you have installed.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="4.5" fill="currentColor"/></svg>
+            <h3>Recorder and replay</h3>
+            <p>Record the screen to MP4 with the microphone and system sound, or keep a replay buffer and save the last 15 to 120 seconds.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="8" y="6" width="16" height="22" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 4h8v4h-8zM12 15h8M12 20h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Enigma Clip</h3>
+            <p>A searchable clipboard history for text, links and images, encrypted on your PC. Pin items, use templates and paste a queue in order.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M26 16a10 10 0 1 1-3-7.1M26 5v6h-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 16l3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Scenarios</h3>
+            <p>Combine a display layout, an audio profile and capture settings, then run them with one shortcut or automatically when a game starts.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="4" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="18" y="4" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><rect x="4" y="18" width="10" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 28l10-10v10z" fill="currentColor"/></svg>
+            <h3>Enigma Overlay</h3>
+            <p>Sound, capture and workspace widgets over the desktop or a borderless game. Press Ctrl+Shift+F9 to open it.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="14" cy="14" r="8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 20l7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <h3>Find a command</h3>
+            <p>Press Ctrl+K and type: any page, action, profile or scenario is a few letters away.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SCREENSHOTS ============ -->
+    <section class="section" id="screens" aria-labelledby="shots-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2" id="shots-title">Screenshots</h2>
+          <p class="muted section-head__note">Click any image to view it full screen</p>
+        </div>
+        <div class="shots shots--control" data-reveal>
+          <button class="frame shot shot--wide" type="button" data-full="assets/app/control-home.webp"><img src="assets/app/control-home.webp" sizes="(max-width: 860px) 100vw, 1180px" alt="Home: shortcuts to displays, audio, Snap, Recorder, Clip and scenarios" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-displays.webp"><img src="assets/app/control-displays.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Displays: two monitors, one rotated to portrait, with position and rotation controls" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-audio.webp"><img src="assets/app/control-audio.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Audio: system volume in 1% steps, audio profiles and the volume of each app" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-snap.webp"><img src="assets/app/control-snap.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Enigma Snap: capture modes, text from screen, screen recording and capture history" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-recorder.webp"><img src="assets/app/control-recorder.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Recorder: capture mode, replay buffer, video quality and audio devices" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-scenarios.webp"><img src="assets/app/control-scenarios.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Scenarios: combine a display layout, an audio profile and capture settings" width="1226" height="843" loading="lazy"></button>
+          <button class="frame shot" type="button" data-full="assets/app/control-profiles.webp"><img src="assets/app/control-profiles.webp" sizes="(max-width: 860px) 100vw, 590px" alt="Profiles: saved display layouts and single-display modes, with export and import" width="1226" height="843" loading="lazy"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <h2 class="h2" id="how-title">How it works</h2>
+          <p class="muted section-head__note">Set it up once, then use shortcuts</p>
+        </div>
+        <ol class="ls-steps" data-reveal>
+          <li>
+            <span class="ls-steps__n">1</span>
+            <h3>Install through Hub</h3>
+            <p>Open Enigma Hub, find Enigma Control in Discover and click Install. A short guide in About shows the main tools.</p>
+          </li>
+          <li>
+            <span class="ls-steps__n">2</span>
+            <h3>Save your setup</h3>
+            <p>Arrange the displays, set the sound and save them as profiles. Then combine profiles and capture settings into a scenario.</p>
+          </li>
+          <li>
+            <span class="ls-steps__n">3</span>
+            <h3>Work with shortcuts</h3>
+            <p>Take screenshots, record, paste from the clipboard history and switch scenarios without opening the window. It waits in the tray.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ SHORTCUTS ============ -->
+    <section class="section" id="shortcuts" aria-labelledby="keys-title">
+      <div class="container">
+        <div class="disk-new" data-reveal>
+          <div>
+            <p class="eyebrow">Version 4.1</p>
+            <h2 class="h2" id="keys-title">Shortcuts you will use every day</h2>
+            <p class="muted">These are the defaults. Change or turn off any of them on the Shortcuts page.</p>
+          </div>
+          <dl class="cube-req ctl-keys">
+            <div><dt><span class="mono">Ctrl+K</span></dt><dd>Find a command</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+1</span></dt><dd>Screenshot</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+7</span></dt><dd>Capture to clipboard</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+F10</span></dt><dd>Text from screen</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+2</span></dt><dd>Start or stop recording</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+3</span></dt><dd>Save the replay</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+4</span></dt><dd>Search the clipboard history</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+8</span></dt><dd>Run a scenario</dd></div>
+            <div><dt><span class="mono">Ctrl+Shift+F9</span></dt><dd>Enigma Overlay</dd></div>
+            <div><dt><span class="mono">Ctrl+Alt+V / B</span></dt><dd>Quieter / louder</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REQUIREMENTS + INSTALL ============ -->
+    <section class="section" aria-labelledby="req-title">
+      <div class="container cube-two">
+        <div class="cube-panel" data-reveal>
+          <h2 class="h2" id="req-title">System requirements</h2>
+          <dl class="cube-req">
+            <div><dt>System</dt><dd>Windows 10 or Windows 11, 64-bit</dd></div>
+            <div><dt>.NET</dt><dd>Not needed, everything is included</dd></div>
+            <div><dt>Enigma Hub</dt><dd>Version 1.4 or newer</dd></div>
+            <div><dt>Video recording</dt><dd>Needs FFmpeg, installed separately. Screenshots work without it</dd></div>
+            <div><dt>Languages</dt><dd>English, Russian, Spanish, German, French</dd></div>
+            <div><dt>Price</dt><dd>Free</dd></div>
+          </dl>
+        </div>
+        <div class="cube-panel" data-reveal>
+          <h2 class="h2">Installation</h2>
+          <ul class="cube-list">
+            <li>Installed through Enigma Hub, our free launcher, in one click.</li>
+            <li>Hub checks every download by its SHA-256.</li>
+            <li>Closing the window hides Control in the tray. Choose Exit there before updating.</li>
+            <li>Already have a portable copy? Connect it in Hub’s library, your data stays.</li>
+            <li>Turn on Start with Windows in Settings to have it ready after every restart.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="install-title">
+      <div class="container">
+        <div class="cube-install" data-reveal>
+          <div>
+            <h2 class="h2" id="install-title">Installing</h2>
+            <p class="muted" data-i18n-unit>Enigma Control is installed through <a href="enigma-hub.html">Enigma Hub</a>, our free launcher. Hub is not code-signed yet, so Windows SmartScreen may show a blue “Windows protected your PC” window the first time. This is normal for small independent apps.</p>
+          </div>
+          <ol class="cube-steps">
+            <li><span>Download and run <span class="mono">EnigmaHubSetup.exe</span>.</span></li>
+            <li><span>If the blue window appears, click <strong>More info</strong>, then <strong>Run anyway</strong>.</span></li>
+            <li><span>In Hub open <strong>Discover</strong>, choose Enigma Control and click <strong>Install</strong>.</span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOURCE CODE ON GITHUB ============ -->
+    <section class="section" aria-labelledby="os-title">
+      <div class="container">
+        <div class="os-block" data-reveal>
+          <div class="os-block__icon" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg></div>
+          <div class="os-block__text">
+            <p class="eyebrow">Source code</p>
+            <h2 class="h2" id="os-title">See how it works inside</h2>
+            <p class="muted">The full source code of Enigma Control is on GitHub: displays, audio, Snap, Recorder, Clip and scenarios. Build it with the .NET 10 SDK, report a bug or suggest an idea.</p>
+          </div>
+          <a class="ghost-btn gh-btn" href="https://github.com/d4rv1n17/Enigma-Control" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>Open on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="vf-cta disk-cta" aria-labelledby="cta-title">
+      <div class="container vf-cta__inner" data-reveal>
+        <h2 class="h2" id="cta-title">Take control of your setup</h2>
+        <p>Enigma Control is free for Windows 10 and 11, and its code is on GitHub.</p>
+        <div class="actions actions--center">
+          <a class="dl-btn" data-hub-download href="https://github.com/d4rv1n17/Enigma-Hub/releases/latest/download/EnigmaHubSetup.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="dl-btn__text">
+              <span class="dl-btn__big">Get Enigma Control</span>
+              <span class="dl-btn__small">Free · downloads Enigma Hub, Enigma Control installs from it</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <dialog class="lightbox" data-lightbox aria-label="Image viewer">
+    <div class="lightbox__top">
+      <span class="lightbox__count" data-lb-count></span>
+      <div class="lightbox__tools">
+        <button class="lb-btn" type="button" data-lb-fullscreen aria-label="Full screen" title="Full screen (F)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <button class="lb-btn" type="button" data-lb-close aria-label="Close" title="Close (Esc)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+      </div>
+    </div>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" data-lb-img alt="">
+      <figcaption class="lightbox__caption" data-lb-caption></figcaption>
+    </figure>
+    <button class="lb-btn lb-nav lb-nav--prev" type="button" data-lb-prev aria-label="Previous image">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+    <button class="lb-btn lb-nav lb-nav--next" type="button" data-lb-next aria-label="Next image">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+    <div class="lightbox__thumbs" data-lb-thumbs></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo logo--small" href="index.html" aria-label="Enigma Studio — home"><img src="assets/brand/logo.svg" alt="Enigma Studio" width="73" height="69"></a>
+          <p class="site-footer__tagline">Not Just a Studio, An Enigma.</p>
+          <a class="site-footer__mail" href="mailto:enigmastudio.md@gmail.com">enigmastudio.md@gmail.com</a>
+          <a class="site-footer__support" href="https://dalink.to/enigma_studio_md" target="_blank" rel="noopener" data-support><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2 0 3.6 1.1 5.1 3 1.5-1.9 3.1-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Support the studio</span></a>
+        </div>
+        <nav class="site-footer__cols" aria-label="Footer">
+          <div class="site-footer__col">
+            <p class="site-footer__head">Games</p>
+            <a href="veil-of-fear.html">Veil of Fear</a>
+            <a href="last-signal.html">Last Signal</a>
+            <a href="twins-hunt.html">Twins' Hunt</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Apps</p>
+            <a href="enigma-cube.html">Enigma Cube</a>
+            <a href="enigma-disk.html">Enigma Disk</a>
+            <a href="enigma-control.html">Enigma Control</a>
+            <a href="enigma-hub.html">Enigma Hub</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Studio</p>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About us</a>
+            <a href="news.html">News</a>
+            <a href="services.html">Services</a>
+            <a href="publishing.html">Publishing</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">More</p>
+            <a href="press.html">Press kit</a>
+            <a href="archive.html">Greywood Archive</a>
+            <a href="thanks.html">Wall of thanks</a>
+            <a href="privacy.html">Privacy</a>
+          </div>
+        </nav>
+      </div>
+      <div class="site-footer__news">
+        <div>
+          <p class="site-footer__head">Newsletter</p>
+          <p class="site-footer__news-text">Fresh news from the studio, straight to your inbox.</p>
+        </div>
+        <form class="subscribe subscribe--compact" data-subscribe novalidate>
+            <label class="visually-hidden" for="nl-foot">Your email</label>
+            <div class="subscribe__row">
+              <input id="nl-foot" type="email" name="email" placeholder="Your email" autocomplete="email" inputmode="email" required>
+              <button class="subscribe__btn" type="submit">Subscribe</button>
+            </div>
+            <p class="subscribe__msg" data-subscribe-msg aria-live="polite"></p>
+            <p class="subscribe__legal" data-i18n-unit>By subscribing you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          </form>
+      </div>
+      <div class="site-footer__bottom">
+        <p class="site-footer__copy">© <span data-year>2026</span> Enigma Studio</p>
+        <div class="social-mini" data-social></div>
+        <a class="to-top" href="#main" data-to-top>Back to top <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true" data-i18n-skip><span>Enigma</span><a class="footer-mark__logo" href="index.html" tabindex="-1"><img src="assets/brand/logo-anim.svg" alt="" width="1390" height="1310" loading="lazy" decoding="async"></a><span>Studio</span></div>
+  </footer>
+
+  <script src="src/config.js"></script>
+  <script src="src/i18n-data.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/main.js"></script>
+  <script src="src/gallery.js"></script>
+</body>
+</html>

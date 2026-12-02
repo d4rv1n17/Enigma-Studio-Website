@@ -3,13 +3,32 @@
 // Newest first. To add a post, copy one block and change it.
 //   id:    short name for the link to this post (news.html#id), latin letters and dashes
 //   date:  'YYYY-MM-DD' (shows the day) or 'YYYY-MM' (month only)
-//   tag:   'studio' | 'vof' | 'twins' | 'cube' | 'disk' | 'hub'  (sets the colour)
+//   tag:   'studio' | 'vof' | 'twins' | 'cube' | 'disk' | 'hub' | 'control'  (sets the colour)
 //   image: a picture from assets/ (the -1280 versions load faster)
 //   link:  where "Read more" leads (a page of the site or any URL)
 //   title / text: one line per language — en, ru, ro, uk.
 //   A missing language falls back to English.
 // =========================================================
 window.ENIGMA_NEWS = [
+  {
+    id: 'enigma-control',
+    date: '2026-12-02',
+    tag: 'control',
+    image: 'assets/app/control-banner-1280.webp',
+    link: 'enigma-control.html',
+    title: {
+      en: 'Meet Enigma Control: displays, sound and capture in one app',
+      ru: 'Встречайте Enigma Control: экраны, звук и съёмка в одном приложении',
+      ro: 'Faceți cunoștință cu Enigma Control: ecrane, sunet și captură într-o singură aplicație',
+      uk: 'Зустрічайте Enigma Control: екрани, звук і зйомка в одному застосунку',
+    },
+    text: {
+      en: 'Our new free Windows app: arrange and rotate displays, control sound for every app, take and mark up screenshots, copy text from the screen, record video with a replay buffer and keep a clipboard history. Scenarios switch your whole setup with one shortcut. Install it from Enigma Hub; the code is on GitHub.',
+      ru: 'Наше новое бесплатное приложение для Windows: расставляйте и поворачивайте мониторы, управляйте звуком каждого приложения, делайте и размечайте скриншоты, копируйте текст с экрана, записывайте видео с буфером повтора и храните историю буфера обмена. Сценарии переключают всю настройку одной клавишей. Устанавливается через Enigma Hub, код открыт на GitHub.',
+      ro: 'Noua noastră aplicație gratuită pentru Windows: aranjați și rotiți monitoarele, controlați sunetul fiecărei aplicații, faceți și adnotați capturi de ecran, copiați text de pe ecran, înregistrați video cu buffer de reluare și păstrați istoricul clipboardului. Scenariile schimbă toată configurația cu o singură tastă. Se instalează din Enigma Hub, codul este pe GitHub.',
+      uk: 'Наш новий безкоштовний застосунок для Windows: розташовуйте й повертайте монітори, керуйте звуком кожного застосунку, робіть і розмічайте скриншоти, копіюйте текст з екрана, записуйте відео з буфером повтору й зберігайте історію буфера обміну. Сценарії перемикають усе налаштування однією клавішею. Встановлюється через Enigma Hub, код відкритий на GitHub.',
+    },
+  },
   {
     id: 'enigma-hub',
     date: '2026-11-21',

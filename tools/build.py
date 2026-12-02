@@ -346,6 +346,14 @@ def structured_data(name, html, lang):
                 "codeRepository": "https://github.com/d4rv1n17/Enigma-Disk",
                 "image": SITE_URL + "assets/og/enigma-disk.jpg",
                 "author": studio, "publisher": studio}
+    elif name == "enigma-control.html":
+        data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enigma Control", "url": url,
+                "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
+                "softwareVersion": "4.1.0", "inLanguage": lang, "isAccessibleForFree": True,
+                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+                "codeRepository": "https://github.com/d4rv1n17/Enigma-Control",
+                "image": SITE_URL + "assets/og/enigma-control.jpg",
+                "author": studio, "publisher": studio}
     elif name == "enigma-hub.html":
         data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enigma Hub", "url": url,
                 "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
