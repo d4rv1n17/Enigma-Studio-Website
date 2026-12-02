@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desktop Apps Privacy — Enigma Studio</title>
+  <meta name="description" content="Privacy for the Microsoft Store editions of Enigma Hub, Cube, Disk and Control.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:title" content="Desktop Apps Privacy — Enigma Studio">
+  <meta property="og:description" content="How Enigma Studio handles your data.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Enigma Studio">
+  <meta property="og:image" content="assets/og/studio.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Desktop Apps Privacy — Enigma Studio">
+  <meta name="twitter:description" content="How Enigma Studio handles your data.">
+  <meta name="twitter:image" content="assets/og/studio.jpg">
+  <link rel="icon" href="favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="assets/icons/favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/koulen-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="src/styles.css">
+  <script>(function(d){var L,F=d.getAttribute('data-lang-fixed');try{L=F||localStorage.getItem('enigma-lang');if(F)localStorage.setItem('enigma-lang',F)}catch(e){L=F}if(!/^(en|ru|ro|uk)$/.test(L||'')){L='en';var n=navigator.languages||[navigator.language||''];for(var i=0;i<n.length;i++){var c=String(n[i]).toLowerCase();if(/^ru/.test(c)){L='ru';break}if(/^(ro|mo)/.test(c)){L='ro';break}if(/^uk/.test(c)){L='uk';break}if(/^en/.test(c))break}}if(!F&&L!=='en'&&d.hasAttribute('data-built')){location.replace(L+'/'+(location.pathname.split('/').pop()||'index.html')+location.search+location.hash);return}d.lang=L;if(L!=='en'&&!F){d.classList.add('i18n-wait');setTimeout(function(){d.classList.remove('i18n-wait')},2500)}})(document.documentElement)</script>
+  <script>try{if(sessionStorage.getItem('enigma-pt')){sessionStorage.removeItem('enigma-pt');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('pt-enter')}}catch(e){}</script>
+</head>
+<body data-page="privacy">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <a class="logo" href="index.html" aria-label="Enigma Studio — home">
+      <img src="assets/brand/logo.svg" alt="Enigma Studio" width="91" height="86">
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <div class="nav-group nav-group--games" data-nav-group>
+        <button class="nav-group__btn" type="button" aria-expanded="false" aria-haspopup="true">Games<svg class="nav-group__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav-group__menu">
+          <a class="nav-app nav-app--vof" href="veil-of-fear.html"><img src="assets/brand/nav-vof.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Veil of Fear</span><span class="nav-app__desc">Psychological horror · PC</span></span></a>
+          <a class="nav-app nav-app--ls" href="last-signal.html"><img src="assets/brand/nav-lastsignal.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Last Signal</span><span class="nav-app__desc">Browser prequel · 2 players</span></span></a>
+          <a class="nav-app nav-app--twins" href="twins-hunt.html"><img src="assets/brand/nav-twins.webp" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Twins’ Hunt</span><span class="nav-app__desc">Action horror · Android</span></span></a>
+        </div>
+      </div>
+      <div class="nav-group nav-group--apps" data-nav-group>
+        <button class="nav-group__btn" type="button" aria-expanded="false" aria-haspopup="true">Apps<svg class="nav-group__chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="nav-group__menu">
+          <a class="nav-app nav-app--cube" href="enigma-cube.html"><img src="assets/brand/enigma-cube.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Cube</span><span class="nav-app__desc">Timer and speedcubing school</span></span></a>
+          <a class="nav-app nav-app--disk" href="enigma-disk.html"><img src="assets/brand/enigma-disk.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Disk</span><span class="nav-app__desc">Disk space analyzer</span></span></a>
+          <a class="nav-app nav-app--control" href="enigma-control.html"><img src="assets/brand/enigma-control.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Control</span><span class="nav-app__desc">Displays, sound and capture</span></span></a>
+          <a class="nav-app nav-app--hub" href="enigma-hub.html"><img src="assets/brand/enigma-hub.png" alt="" width="40" height="40"><span class="nav-app__text"><span class="nav-app__name">Enigma Hub</span><span class="nav-app__desc">All studio apps in one place</span></span></a>
+        </div>
+      </div>
+      <a href="news.html">News</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="legal-page">
+<section class="page-hero page-hero--plain"><div class="container page-hero__inner">
+<p class="eyebrow">Enigma Studio Moldova · Windows apps</p>
+<h1 class="page-hero__title">Desktop apps privacy policy</h1>
+<p class="lead page-hero__lead">Enigma Hub, Enigma Cube, Enigma Disk and Enigma Control — Microsoft Store editions.</p>
+<p class="legal__updated">Last updated: 2 December 2026</p></div></section>
+<section class="section legal"><div class="container legal__wrap"><article>
+<h2>Who we are and scope</h2>
+<p>Enigma Studio Moldova publishes these four Windows applications. Contact: <a href="mailto:enigmastudio.md@gmail.com">enigmastudio.md@gmail.com</a>. This page describes the Microsoft Store editions. Our website has a <a href="privacy.html">separate privacy policy</a>.</p>
+<h2>Local use and accounts</h2>
+<p>The applications do not require an Enigma account. They have no advertising or Enigma analytics service. Application preferences and working data are stored locally. The Store editions use separate profiles from editions downloaded from our website; website profiles are not automatically imported or deleted.</p>
+<h2>Enigma Hub</h2>
+<p>Hub stores your interface preferences, favourites and local launch/activity history. It checks which Enigma Store packages are installed. Product launch uses a short-lived, one-use ticket over HTTP on 127.0.0.1 between Hub and the selected product on your own PC. This local communication is not sent to an Enigma server.</p>
+<p>Hub retrieves public release news from GitHub. These requests disclose ordinary network information, such as your IP address and a technical user-agent, to GitHub. News may be cached locally. Hub opens Microsoft Store for installation and updates; Microsoft processes Store downloads and account information under its own policies. Support and website links open in your browser only when selected.</p>
+<h2>Enigma Cube</h2>
+<p>Cube stores solve times, scrambles, sessions, learning progress and settings locally. If you connect a compatible Bluetooth smart cube, Cube receives device identifiers, moves and cube state to provide timing and training. Bluetooth access is used for this connection. Cube does not upload your solves or Bluetooth data. Exports are saved to a file you choose.</p>
+<h2>Enigma Disk</h2>
+<p>Disk reads information about files and folders on drives you scan. Snapshots include local paths, sizes, timestamps and file metadata; duplicate checks read candidate file contents. Reports and snapshots can reveal personal file names and locations. These remain on your PC unless you choose to export or share them. Cleanup changes or deletes only the items you confirm.</p>
+<p>Daily snapshots are optional. Enabling them allows Disk to run in the background and start when you sign in to Windows. You can disable daily snapshots in the application or disable its startup task in Windows Settings. Scanning does not send file contents or snapshots to us.</p>
+<h2>Enigma Control</h2>
+<p>Control reads display arrangements, audio devices, volume sessions and running application names for the tools and automation rules you use. Profiles, scenarios and settings are local. Screenshots and recordings may contain anything visible on the selected screen or window; optional microphone and system-audio capture may contain voices or other personal information. Captures are saved locally to the selected destination. OCR uses locally installed Windows recognition languages.</p>
+<p>Clipboard history is off by default. If enabled, Control reads supported clipboard text and images and stores its history locally with Windows user-bound encryption. You can pause history, exclude applications, remove entries and set retention. Avoid copying sensitive information while history is enabled. Capture-to-clipboard and text-from-screen tools request exclusion from history. Control does not upload clipboard entries, captures or audio.</p>
+<p>Video recording and replay require a separately provided compatible FFmpeg executable. It is not bundled or downloaded automatically. Windows startup is optional and can be disabled in Control or Windows Startup settings. Closing Control normally leaves it in the tray; choose Exit to stop it.</p>
+<h2>Your choices, retention and sharing</h2>
+<p>Local history and preferences remain until you remove them, clear relevant history, reset the Store app where available, or remove the profile. Product-specific retention settings apply where provided. Files you export or save outside the app profile remain where you saved them. Removing a package does not remove files you exported elsewhere.</p>
+<p>We do not receive your local app data automatically. If you send us a support email, we receive your email address and the message and attachments you choose to send, and use them to respond. Remove private content from screenshots, reports and logs before sharing them. Contact us to request access to, correction or deletion of support information you sent us.</p>
+<h2>Third-party services and changes</h2>
+<p>Microsoft Store, Windows features, GitHub and any external page you choose to open operate under their own privacy policies. We update this page and its date when these applications' data handling changes.</p>
+</article></div></section></main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a class="logo logo--small" href="index.html" aria-label="Enigma Studio — home"><img src="assets/brand/logo.svg" alt="Enigma Studio" width="73" height="69"></a>
+          <p class="site-footer__tagline">Not Just a Studio, An Enigma.</p>
+          <a class="site-footer__mail" href="mailto:enigmastudio.md@gmail.com">enigmastudio.md@gmail.com</a>
+          <a class="site-footer__support" href="https://dalink.to/enigma_studio_md" target="_blank" rel="noopener" data-support><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 8 3.4 4.5 6.9 4.5c2 0 3.6 1.1 5.1 3 1.5-1.9 3.1-3 5.1-3 3.5 0 5.5 3.5 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Support the studio</span></a>
+        </div>
+        <nav class="site-footer__cols" aria-label="Footer">
+          <div class="site-footer__col">
+            <p class="site-footer__head">Games</p>
+            <a href="veil-of-fear.html">Veil of Fear</a>
+            <a href="last-signal.html">Last Signal</a>
+            <a href="twins-hunt.html">Twins' Hunt</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Apps</p>
+            <a href="enigma-cube.html">Enigma Cube</a>
+            <a href="enigma-disk.html">Enigma Disk</a>
+            <a href="enigma-control.html">Enigma Control</a>
+            <a href="enigma-hub.html">Enigma Hub</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">Studio</p>
+            <a href="index.html">Home</a>
+            <a href="index.html#about">About us</a>
+            <a href="news.html">News</a>
+            <a href="services.html">Services</a>
+            <a href="publishing.html">Publishing</a>
+            <a href="contact.html">Contact</a>
+          </div>
+          <div class="site-footer__col">
+            <p class="site-footer__head">More</p>
+            <a href="press.html">Press kit</a>
+            <a href="archive.html">Greywood Archive</a>
+            <a href="thanks.html">Wall of thanks</a>
+            <a href="privacy.html">Privacy</a>
+          </div>
+        </nav>
+      </div>
+      <div class="site-footer__news">
+        <div>
+          <p class="site-footer__head">Newsletter</p>
+          <p class="site-footer__news-text">Fresh news from the studio, straight to your inbox.</p>
+        </div>
+        <form class="subscribe subscribe--compact" data-subscribe novalidate>
+            <label class="visually-hidden" for="nl-foot">Your email</label>
+            <div class="subscribe__row">
+              <input id="nl-foot" type="email" name="email" placeholder="Your email" autocomplete="email" inputmode="email" required>
+              <button class="subscribe__btn" type="submit">Subscribe</button>
+            </div>
+            <p class="subscribe__msg" data-subscribe-msg aria-live="polite"></p>
+            <p class="subscribe__legal" data-i18n-unit>By subscribing you agree to our <a href="privacy.html">Privacy Policy</a>.</p>
+          </form>
+      </div>
+      <div class="site-footer__bottom">
+        <p class="site-footer__copy">© <span data-year>2026</span> Enigma Studio</p>
+        <div class="social-mini" data-social></div>
+        <a class="to-top" href="#main" data-to-top>Back to top <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+    <div class="footer-mark" aria-hidden="true" data-i18n-skip><span>Enigma</span><a class="footer-mark__logo" href="index.html" tabindex="-1"><img src="assets/brand/logo-anim.svg" alt="" width="1390" height="1310" loading="lazy" decoding="async"></a><span>Studio</span></div>
+  </footer>
+
+  <script src="src/config.js"></script>
+  <script src="src/i18n-data.js"></script>
+  <script src="src/i18n.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
