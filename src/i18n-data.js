@@ -1158,7 +1158,17 @@ window.ENIGMA_I18N_DATA = {
   "Get Enigma Control in Microsoft Store. A short guide in About shows the main tools.": "Получите Enigma Control в Microsoft Store. Короткий гид в разделе «О программе» покажет главные инструменты.",
   "Get Hub": "Получите Hub",
   "Install Enigma Hub from Microsoft Store in one click. It updates by itself.": "Установите Enigma Hub из Microsoft Store в один клик. Он обновляется сам.",
-  "Free for Windows, in Microsoft Store. The code of every app is open.": "Бесплатно для Windows, в Microsoft Store. Код каждого приложения открыт."
+  "Free for Windows, in Microsoft Store. The code of every app is open.": "Бесплатно для Windows, в Microsoft Store. Код каждого приложения открыт.",
+  "What’s new in 1.8": "Что нового в 1.8",
+  "Quick launch: press Ctrl+Space in Hub or choose Quick launch in the tray to find and open any app, game or command. An optional global shortcut works anywhere in Windows.": "Быстрый запуск: нажмите Ctrl+Space в Hub или выберите «Быстрый запуск» в трее, чтобы найти и открыть любое приложение, игру или команду. По желанию — глобальное сочетание клавиш, которое работает в любом месте Windows.",
+  "A cleaner quick-launch window with sections for apps, games and commands, the real app icons and full keyboard control.": "Аккуратное окно быстрого запуска: разделы для приложений, игр и команд, настоящие иконки приложений и полное управление с клавиатуры.",
+  "Settings backups for Cube, Disk and Control: Hub keeps up to ten snapshots and restores any of them in Settings → Installation.": "Резервные копии настроек Cube, Disk и Control: Hub хранит до десяти копий и восстанавливает любую в «Настройки → Установка».",
+  "News subscriptions: follow only the apps and studio news you care about, with unread counts and Mark all as read.": "Подписки на новости: следите только за нужными приложениями и новостями студии, со счётчиком непрочитанного и кнопкой «Отметить всё как прочитанное».",
+  "What came in 1.7": "Что появилось в 1.7",
+  "Studio news straight from this website, with a featured story, filters and offline reading.": "Новости студии прямо с этого сайта: главная история, фильтры и чтение без интернета.",
+  "Hub stays in the tray with its own panel for quick launch, settings and updates.": "Hub остаётся в трее, у него своя панель для быстрого запуска, настроек и обновлений.",
+  "Desktop shortcuts open Cube, Disk and Control directly, and Hub can create them for you.": "Ярлыки на рабочем столе открывают Cube, Disk и Control напрямую, и Hub может создать их сам.",
+  "Optional start with Windows and a short logo animation at startup.": "Запуск вместе с Windows по желанию и короткая анимация логотипа при старте."
  },
  "ro": {
   "Skip to content": "Salt la conținut",
@@ -2305,7 +2315,17 @@ window.ENIGMA_I18N_DATA = {
   "Get Enigma Control in Microsoft Store. A short guide in About shows the main tools.": "Obțineți Enigma Control din Microsoft Store. Un ghid scurt din secțiunea Despre arată instrumentele principale.",
   "Get Hub": "Obțineți Hub",
   "Install Enigma Hub from Microsoft Store in one click. It updates by itself.": "Instalați Enigma Hub din Microsoft Store cu un clic. Se actualizează singur.",
-  "Free for Windows, in Microsoft Store. The code of every app is open.": "Gratuit pentru Windows, în Microsoft Store. Codul fiecărei aplicații este deschis."
+  "Free for Windows, in Microsoft Store. The code of every app is open.": "Gratuit pentru Windows, în Microsoft Store. Codul fiecărei aplicații este deschis.",
+  "What’s new in 1.8": "Ce este nou în 1.8",
+  "Quick launch: press Ctrl+Space in Hub or choose Quick launch in the tray to find and open any app, game or command. An optional global shortcut works anywhere in Windows.": "Lansare rapidă: apăsați Ctrl+Space în Hub sau alegeți Lansare rapidă din tavă pentru a găsi și deschide orice aplicație, joc sau comandă. O combinație globală opțională funcționează oriunde în Windows.",
+  "A cleaner quick-launch window with sections for apps, games and commands, the real app icons and full keyboard control.": "O fereastră de lansare rapidă mai clară, cu secțiuni pentru aplicații, jocuri și comenzi, pictogramele reale ale aplicațiilor și control complet de la tastatură.",
+  "Settings backups for Cube, Disk and Control: Hub keeps up to ten snapshots and restores any of them in Settings → Installation.": "Copii de rezervă ale setărilor pentru Cube, Disk și Control: Hub păstrează până la zece copii și o restabilește pe oricare din Setări → Instalare.",
+  "News subscriptions: follow only the apps and studio news you care about, with unread counts and Mark all as read.": "Abonamente la știri: urmăriți doar aplicațiile și știrile studioului care vă interesează, cu numărul celor necitite și Marchează totul ca citit.",
+  "What came in 1.7": "Ce a apărut în 1.7",
+  "Studio news straight from this website, with a featured story, filters and offline reading.": "Știrile studioului direct de pe acest site, cu un articol principal, filtre și citire offline.",
+  "Hub stays in the tray with its own panel for quick launch, settings and updates.": "Hub rămâne în tavă, cu propriul panou pentru lansare rapidă, setări și actualizări.",
+  "Desktop shortcuts open Cube, Disk and Control directly, and Hub can create them for you.": "Scurtăturile de pe desktop deschid direct Cube, Disk și Control, iar Hub le poate crea pentru dvs.",
+  "Optional start with Windows and a short logo animation at startup.": "Pornire opțională odată cu Windows și o scurtă animație a logoului la lansare."
  },
  "uk": {
   "Skip to content": "Перейти до вмісту",
@@ -3465,6 +3485,16 @@ window.ENIGMA_I18N_DATA = {
   "Get Enigma Control in Microsoft Store. A short guide in About shows the main tools.": "Отримайте Enigma Control у Microsoft Store. Короткий гід у розділі «Про програму» покаже головні інструменти.",
   "Get Hub": "Отримайте Hub",
   "Install Enigma Hub from Microsoft Store in one click. It updates by itself.": "Встановіть Enigma Hub з Microsoft Store в один клік. Він оновлюється сам.",
-  "Free for Windows, in Microsoft Store. The code of every app is open.": "Безкоштовно для Windows, у Microsoft Store. Код кожного застосунку відкритий."
+  "Free for Windows, in Microsoft Store. The code of every app is open.": "Безкоштовно для Windows, у Microsoft Store. Код кожного застосунку відкритий.",
+  "What’s new in 1.8": "Що нового в 1.8",
+  "Quick launch: press Ctrl+Space in Hub or choose Quick launch in the tray to find and open any app, game or command. An optional global shortcut works anywhere in Windows.": "Швидкий запуск: натисніть Ctrl+Space у Hub або виберіть «Швидкий запуск» у треї, щоб знайти й відкрити будь-який застосунок, гру чи команду. За бажанням — глобальне поєднання клавіш, яке працює будь-де у Windows.",
+  "A cleaner quick-launch window with sections for apps, games and commands, the real app icons and full keyboard control.": "Охайне вікно швидкого запуску: розділи для застосунків, ігор і команд, справжні іконки застосунків і повне керування з клавіатури.",
+  "Settings backups for Cube, Disk and Control: Hub keeps up to ten snapshots and restores any of them in Settings → Installation.": "Резервні копії налаштувань Cube, Disk і Control: Hub зберігає до десяти копій і відновлює будь-яку в «Налаштування → Встановлення».",
+  "News subscriptions: follow only the apps and studio news you care about, with unread counts and Mark all as read.": "Підписки на новини: стежте лише за потрібними застосунками та новинами студії, з лічильником непрочитаного й кнопкою «Позначити все як прочитане».",
+  "What came in 1.7": "Що з’явилося в 1.7",
+  "Studio news straight from this website, with a featured story, filters and offline reading.": "Новини студії просто з цього сайту: головна історія, фільтри й читання без інтернету.",
+  "Hub stays in the tray with its own panel for quick launch, settings and updates.": "Hub залишається в треї, має власну панель для швидкого запуску, налаштувань і оновлень.",
+  "Desktop shortcuts open Cube, Disk and Control directly, and Hub can create them for you.": "Ярлики на робочому столі відкривають Cube, Disk і Control напряму, і Hub може створити їх сам.",
+  "Optional start with Windows and a short logo animation at startup.": "Запуск разом із Windows за бажанням і коротка анімація логотипа під час старту."
  }
 };

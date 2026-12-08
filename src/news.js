@@ -11,6 +11,25 @@
 // =========================================================
 window.ENIGMA_NEWS = [
   {
+    id: 'enigma-hub-1-8',
+    date: '2026-12-08',
+    tag: 'hub',
+    image: 'assets/app/hub18-banner-1280.webp',
+    link: 'enigma-hub.html',
+    title: {
+      en: 'Enigma Hub 1.8.1: quick launch, backups and news',
+      ru: 'Enigma Hub 1.8.1: быстрый запуск, резервные копии и новости',
+      ro: 'Enigma Hub 1.8.1: lansare rapidă, copii de rezervă și știri',
+      uk: 'Enigma Hub 1.8.1: швидкий запуск, резервні копії та новини',
+    },
+    text: {
+      en: 'Press Ctrl+Space and open any app, game or Hub command from one search window, or turn on a global shortcut to use it anywhere in Windows. Hub now backs up the settings of Cube, Disk and Control and restores them in one click, and News lets you follow only the apps you care about, with unread counts. The tray got its own panel with quick launch, settings and updates. Update in Microsoft Store.',
+      ru: 'Нажмите Ctrl+Space и откройте любое приложение, игру или команду Hub из одного окна поиска, или включите глобальное сочетание, чтобы пользоваться им в любом месте Windows. Hub теперь делает резервные копии настроек Cube, Disk и Control и восстанавливает их в один клик, а в новостях можно подписаться только на нужные приложения, со счётчиком непрочитанного. У трея появилась своя панель с быстрым запуском, настройками и обновлениями. Обновление — в Microsoft Store.',
+      ro: 'Apăsați Ctrl+Space și deschideți orice aplicație, joc sau comandă Hub dintr-o singură fereastră de căutare, sau activați o combinație globală pentru a o folosi oriunde în Windows. Hub face acum copii de rezervă ale setărilor Cube, Disk și Control și le restabilește cu un clic, iar în Știri puteți urmări doar aplicațiile care vă interesează, cu numărul celor necitite. Tava are acum propriul panou cu lansare rapidă, setări și actualizări. Actualizarea este în Microsoft Store.',
+      uk: 'Натисніть Ctrl+Space і відкрийте будь-який застосунок, гру чи команду Hub з одного вікна пошуку, або ввімкніть глобальне поєднання, щоб користуватися ним будь-де у Windows. Hub тепер робить резервні копії налаштувань Cube, Disk і Control і відновлює їх в один клік, а в новинах можна підписатися лише на потрібні застосунки, з лічильником непрочитаного. Трей отримав власну панель зі швидким запуском, налаштуваннями й оновленнями. Оновлення — у Microsoft Store.',
+    },
+  },
+  {
     id: 'enigma-hub-1-6',
     date: '2026-12-08',
     tag: 'hub',

@@ -111,7 +111,7 @@ window.ENIGMA_CONFIG = {
   // Enigma Hub: the launcher for all studio apps. Like Enigma Disk, the link always points to
   // EnigmaHubSetup.exe of the LATEST GitHub release; version, size and SHA-256 are read live from GitHub.
   enigmaHub: {
-    version: '1.6.0',
+    version: '1.8.1',
     size: '87 MB',
     url: 'https://github.com/d4rv1n17/Enigma-Hub/releases/latest/download/EnigmaHubSetup.exe',
     repo: 'https://github.com/d4rv1n17/Enigma-Hub',
