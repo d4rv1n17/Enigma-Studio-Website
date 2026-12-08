@@ -33,7 +33,7 @@ window.ENIGMA_NEWS = [
     id: 'microsoft-store',
     date: '2026-12-08',
     tag: 'studio',
-    image: 'assets/art/studio-desk-1280.webp',
+    image: 'assets/app/store-banner-1280.webp',
     link: 'enigma-hub.html',
     title: {
       en: 'Our apps are now in Microsoft Store',
