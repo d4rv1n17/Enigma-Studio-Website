@@ -11,6 +11,25 @@
 // =========================================================
 window.ENIGMA_NEWS = [
   {
+    id: 'microsoft-store',
+    date: '2026-12-08',
+    tag: 'hub',
+    image: 'assets/app/hub-banner-1280.webp',
+    link: 'enigma-hub.html',
+    title: {
+      en: 'Our apps are now in Microsoft Store',
+      ru: 'Наши приложения теперь в Microsoft Store',
+      ro: 'Aplicațiile noastre sunt acum în Microsoft Store',
+      uk: 'Наші застосунки тепер у Microsoft Store',
+    },
+    text: {
+      en: 'Enigma Hub, Enigma Cube, Enigma Disk and Enigma Control are published in Microsoft Store. Install any of them in one click: the Store checks the app and keeps it up to date, with no installers to download and no Windows warnings. The code stays open on GitHub.',
+      ru: 'Enigma Hub, Enigma Cube, Enigma Disk и Enigma Control опубликованы в Microsoft Store. Любое из них ставится в один клик: Store проверяет приложение и сам его обновляет, без скачивания установщиков и предупреждений Windows. Код по-прежнему открыт на GitHub.',
+      ro: 'Enigma Hub, Enigma Cube, Enigma Disk și Enigma Control sunt publicate în Microsoft Store. Oricare dintre ele se instalează cu un clic: Store verifică aplicația și o actualizează singur, fără instalatoare de descărcat și fără avertismente Windows. Codul rămâne deschis pe GitHub.',
+      uk: 'Enigma Hub, Enigma Cube, Enigma Disk і Enigma Control опубліковано в Microsoft Store. Будь-який із них встановлюється в один клік: Store перевіряє застосунок і сам його оновлює, без завантаження інсталяторів і попереджень Windows. Код і далі відкритий на GitHub.',
+    },
+  },
+  {
     id: 'enigma-control',
     date: '2026-12-02',
     tag: 'control',

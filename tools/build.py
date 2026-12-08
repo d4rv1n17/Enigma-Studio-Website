@@ -335,14 +335,14 @@ def structured_data(name, html, lang):
                 "softwareVersion": "3.1", "datePublished": "2022-04-09", "dateModified": "2026-10-09", "inLanguage": lang,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                 "image": SITE_URL + "assets/app/cube-banner.webp",
-                "isAccessibleForFree": True, "codeRepository": "https://github.com/d4rv1n17/Enigma-Cube",
+                "isAccessibleForFree": True, "downloadUrl": "https://apps.microsoft.com/detail/9NHFWQ7D5B8Z", "codeRepository": "https://github.com/d4rv1n17/Enigma-Cube",
                 "author": studio, "publisher": studio}
     elif name == "enigma-disk.html":
         data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enigma Disk", "url": url,
                 "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
                 "softwareVersion": "1.1", "datePublished": "2026-10-09", "inLanguage": lang, "isAccessibleForFree": True,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                "downloadUrl": "https://github.com/d4rv1n17/Enigma-Disk/releases/latest",
+                "downloadUrl": "https://apps.microsoft.com/detail/9NZJ63S5JKJ5",
                 "codeRepository": "https://github.com/d4rv1n17/Enigma-Disk",
                 "image": SITE_URL + "assets/og/enigma-disk.jpg",
                 "author": studio, "publisher": studio}
@@ -351,7 +351,7 @@ def structured_data(name, html, lang):
                 "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
                 "softwareVersion": "4.1.0", "inLanguage": lang, "isAccessibleForFree": True,
                 "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                "codeRepository": "https://github.com/d4rv1n17/Enigma-Control",
+                "downloadUrl": "https://apps.microsoft.com/detail/9NRQSD287NGK", "codeRepository": "https://github.com/d4rv1n17/Enigma-Control",
                 "image": SITE_URL + "assets/og/enigma-control.jpg",
                 "author": studio, "publisher": studio}
     elif name == "enigma-hub.html":
@@ -359,7 +359,7 @@ def structured_data(name, html, lang):
                 "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
                 "softwareVersion": "1.2.3", "datePublished": "2026-11-17", "dateModified": "2026-11-19", "inLanguage": lang,
                 "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-                "downloadUrl": "https://github.com/d4rv1n17/Enigma-Hub/releases/latest",
+                "downloadUrl": "https://apps.microsoft.com/detail/9NC49JSQM8RT",
                 "codeRepository": "https://github.com/d4rv1n17/Enigma-Hub",
                 "image": SITE_URL + "assets/og/enigma-hub.jpg",
                 "author": studio, "publisher": studio}

@@ -42,6 +42,9 @@ if (CONFIG.servicePrices) document.querySelectorAll('[data-svc-price]').forEach(
 }
 if (CONFIG.supportUrl) document.querySelectorAll('[data-support]').forEach((a) => { a.href = CONFIG.supportUrl; });
 
+// ---- Microsoft Store buttons (from config) -------------------
+if (CONFIG.store) document.querySelectorAll('[data-store]').forEach((a) => { const u = CONFIG.store[a.dataset.store]; if (u) a.href = u; });
+
 // ---- Enigma Disk + source-code links (from config) ----------
 const disk = CONFIG.enigmaDisk;
 if (disk) {

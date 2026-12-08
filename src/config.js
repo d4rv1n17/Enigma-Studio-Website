@@ -78,7 +78,18 @@ window.ENIGMA_CONFIG = {
     price: '$2.99',
   },
 
-  // Apps are installed through Enigma Hub: every download button on the site downloads
+  // Microsoft Store pages of our apps. Every download button on the site opens the app's
+  // Store page (buttons with data-store="cube|disk|hub|control"); nothing is downloaded from the site itself.
+  store: {
+    cube: 'https://apps.microsoft.com/detail/9NHFWQ7D5B8Z',
+    disk: 'https://apps.microsoft.com/detail/9NZJ63S5JKJ5',
+    hub: 'https://apps.microsoft.com/detail/9NC49JSQM8RT',
+    control: 'https://apps.microsoft.com/detail/9NRQSD287NGK',
+  },
+
+  // The entries below only feed the version and source-code links on the app pages
+  // (versions are read live from GitHub releases). Older notes:
+  // Apps used to be installed through Enigma Hub: every download button on the site downloaded
   // EnigmaHubSetup.exe (enigmaHub below). The entries for Disk and Cube only feed the version,
   // repository and source-code links on their pages.
   // Enigma Disk: the download button downloads the installer right away.
