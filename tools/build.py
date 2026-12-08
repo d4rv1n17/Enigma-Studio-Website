@@ -357,7 +357,7 @@ def structured_data(name, html, lang):
     elif name == "enigma-hub.html":
         data = {"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Enigma Hub", "url": url,
                 "description": desc, "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11",
-                "softwareVersion": "1.2.3", "datePublished": "2026-11-17", "dateModified": "2026-11-19", "inLanguage": lang,
+                "softwareVersion": "1.6.0", "datePublished": "2026-11-17", "dateModified": "2026-12-08", "inLanguage": lang,
                 "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
                 "downloadUrl": "https://apps.microsoft.com/detail/9NC49JSQM8RT",
                 "codeRepository": "https://github.com/d4rv1n17/Enigma-Hub",

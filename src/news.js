@@ -11,10 +11,29 @@
 // =========================================================
 window.ENIGMA_NEWS = [
   {
-    id: 'microsoft-store',
+    id: 'enigma-hub-1-6',
     date: '2026-12-08',
     tag: 'hub',
     image: 'assets/app/hub-banner-1280.webp',
+    link: 'enigma-hub.html',
+    title: {
+      en: 'Enigma Hub 1.6: Enigma Control and a new look',
+      ru: 'Enigma Hub 1.6: Enigma Control и новый дизайн',
+      ro: 'Enigma Hub 1.6: Enigma Control și un aspect nou',
+      uk: 'Enigma Hub 1.6: Enigma Control і новий дизайн',
+    },
+    text: {
+      en: 'Hub now installs, updates and removes Enigma Control, keeping your settings, and can start it in the background with Windows. The whole app got the Enigma Control design with a smooth startup animation, a new About section with a short intro, and a catalog that keeps the three featured apps in view in every language. Get the update in Microsoft Store.',
+      ru: 'Теперь Hub устанавливает, обновляет и удаляет Enigma Control, сохраняя ваши настройки, и может запускать его в фоне вместе с Windows. Всё приложение получило дизайн Enigma Control с плавной анимацией запуска, новый раздел «О программе» с коротким интро и каталог, где три главных приложения видны на любом языке. Обновление уже в Microsoft Store.',
+      ro: 'Acum Hub instalează, actualizează și elimină Enigma Control, păstrând setările, și îl poate porni în fundal odată cu Windows. Întreaga aplicație a primit designul Enigma Control cu o animație de pornire fluidă, o secțiune nouă Despre cu o scurtă introducere și un catalog care păstrează cele trei aplicații principale la vedere în orice limbă. Actualizarea este deja în Microsoft Store.',
+      uk: 'Тепер Hub встановлює, оновлює й видаляє Enigma Control, зберігаючи ваші налаштування, і може запускати його у фоні разом із Windows. Увесь застосунок отримав дизайн Enigma Control з плавною анімацією запуску, новий розділ «Про програму» з коротким інтро та каталог, де три головні застосунки видно будь-якою мовою. Оновлення вже в Microsoft Store.',
+    },
+  },
+  {
+    id: 'microsoft-store',
+    date: '2026-12-08',
+    tag: 'studio',
+    image: 'assets/art/studio-desk-1280.webp',
     link: 'enigma-hub.html',
     title: {
       en: 'Our apps are now in Microsoft Store',
