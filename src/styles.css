@@ -3709,3 +3709,13 @@ html.pt-leave body { transition: opacity .4s cubic-bezier(.4, 0, .2, 1), filter 
   .ctl-mark, .ctl-mark__tile, .ctl-mark__accent, .ctl-mark__bracket { animation: none; opacity: 1; }
   .ctl-mark__bracket { opacity: .6; }
 }
+
+/* ---------- App icon cards: centering that also works in Safari ----------
+   Safari does not stretch a grid row to a height that comes from aspect-ratio, so the icon
+   stuck to the top of the card. The icon is centered by its own position instead. */
+.cube-icon-card, .app-card__media { position: relative; }
+.cube-icon-card > img, .app-card__media > img { position: absolute; inset: 0; margin: auto; }
+.support__icon { height: clamp(64px, 7vw, 84px); }
+.os-block__icon { height: 72px; }
+.next-proj__go { height: clamp(56px, 7vw, 84px); }
+.video__play { height: clamp(68px, 9vw, 104px); }
